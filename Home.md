@@ -13,7 +13,7 @@ The package provides the following three methods to interact with the Yahoo Fina
 <br />
 
 ### *yahoo*.`Get.Prices`
-This method has just one mandatory argument: the ticker!
+This method has just one mandatory argument: the ticker!<br />
 As an example, the following three lines of code will print on screen the timeseries of `AAPL` close prices:
 
 <br />
