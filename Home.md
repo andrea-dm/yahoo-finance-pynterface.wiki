@@ -1,6 +1,4 @@
-# Welcome to the yahoo-finance-pynterface wiki!
-
-{{ciao}}
+# Welcome to the **yahoo-finance-pynterface** wiki!
 
 Basic usage:
 
