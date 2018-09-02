@@ -6,9 +6,16 @@
 It is really easy to use the Yahoo Finance Python Interface!<br />
 We may use `yahoo-finance-pynterface` to retrieve the timeseries of stock prices (anything between open, high, low, and close) and volumes as well as the timeseries of dividends and stock splits.<br />
 The package provides the following three methods to interact with the Yahoo Finance API:
+
 - *yahoo*.`Get.Prices`
 - *yahoo*.`Get.Dividends`
 - *yahoo*.`Get.Splits`
+
+As a matter of fact, the Yahoo Finance Python Interface provides also the method
+
+- *yahoo*.`Get.Info`
+
+which is designed to expose basic info about the financial instrument we are interested in.
 
 <br />
 
@@ -71,12 +78,6 @@ However, in such a case a `dict` of `str, pandas.Dataframe` pairs is returned:
 
 ***
 
-<br />
-
-As a matter of fact, the Yahoo Finance Python Interface provides also the method
-- *yahoo*.`Get.Info`
-
-which is designed to expose basic info about the financial instrument we are interested in.
 <br />
 
 ## Advanced usage
