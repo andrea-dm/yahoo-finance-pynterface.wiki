@@ -2,7 +2,7 @@
 
 <br />
 
-## Getting Started
+## A brief review
 It is really easy to use the Yahoo Finance Python Interface!<br />
 We may use `yahoo-finance-pynterface` to retrieve the timeseries of stock prices (anything between open, high, low, and close) and volumes as well as the timeseries of dividends and stock splits.<br />
 The package provides the following three methods to interact with the Yahoo Finance API:
