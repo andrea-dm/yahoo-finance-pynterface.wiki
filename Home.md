@@ -22,7 +22,9 @@ As an example, the following three lines of code will print on screen the timese
     print(data['Close'])
 ```
 <br />
+
 > Notice that the object `data` returned by the method `yahoo.Get.Prices` is an instance of the class `pandas.DataFrame`
+
 <br />
 Since `data` is a `pandas.DataFrame`, we can plot the result in a line chart as follows:
 
