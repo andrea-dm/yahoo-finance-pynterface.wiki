@@ -75,15 +75,9 @@ However, in such a case a `dict` of `str, pandas.Dataframe` pairs is returned:
 
 <br />
 
-
-***
-
-<br />
-
 ## Advanced usage
 *work in progress*
 
-<br />
 <br />
 
 ## For the developers
