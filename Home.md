@@ -11,10 +11,12 @@ The package provides the following three methods to interact with the Yahoo Fina
 - `yahoo.Get.Splits`
 
 <br />
+
 ### `yahoo.Get.Prices`
 This method has just one mandatory argument: the ticker!
 As an example, the following three lines of code will print on screen the timeseries of `AAPL` close prices:
 
+<br />
 ```python
     import yahoo_finance_pynterface as yahoo
     
@@ -26,6 +28,7 @@ As an example, the following three lines of code will print on screen the timese
 > Notice that the object `data` returned by the method `yahoo.Get.Prices` is an instance of the class `pandas.DataFrame`
 
 <br />
+
 Since `data` is a `pandas.DataFrame`, we can plot the result in a line chart as follows:
 
 ```python    
