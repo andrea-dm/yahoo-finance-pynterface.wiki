@@ -75,6 +75,7 @@ However, in such a case a `dict` of `str, pandas.Dataframe` pairs is returned:
 
 As a matter of fact, the Yahoo Finance Python Interface provides also the method
 - *yahoo*.`Get.Info`
+
 which is designed to expose basic info about the financial instrument we are interested in.
 <br />
 
