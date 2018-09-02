@@ -11,7 +11,7 @@ The package provides the following three methods to interact with the Yahoo Fina
 - `yahoo.Get.Splits`
 
 <br />
-#### `yahoo.Get.Prices`
+### `yahoo.Get.Prices`
 This method has just one mandatory argument: the ticker!
 As an example, the following three lines of code will print on screen the timeseries of `AAPL` close prices:
 
@@ -29,7 +29,3 @@ Since `data` is a `pandas.DataFrame`, we can plot the result in a line chart as 
 ```python    
     data.plot(y='Close')
 ```
-
-<br />
-
-Check the "examples" folder for further _examples_!
