@@ -81,3 +81,26 @@ which is designed to expose basic info about the financial instrument we are int
 
 ## Advanced usage
 *work in progress*
+
+<br />
+<br />
+
+## For the developers
+If you are a developer, or just a very curious person, you might be interested in the following:
+
+- why the namespace `Get`?
+- what are the "access modes" (or "api")?
+- why concurrency?
+
+<br />
+
+## Implementation
+The following are the classes implemented in **yahoo-finance-pynterface**:
+- *class* `Get`
+- *class* `api.Session`
+- *class* `api.Response`
+- *class* `api.Query`
+- *enumeration class* `api.EventsInQuery`
+- *enumeration class* `api.AccessModeInQuery`
+- *enumeration class* `core.ProcessingMode`
+- *enumeration class* `core.API`
