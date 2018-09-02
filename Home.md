@@ -13,6 +13,6 @@ The following three lines of code will print on screen the timeseries of `AAPL` 
     print(data['Close'])
 ```
 
-> Notice that the object `data` returned by the method `yahoo.Get.Prices` is an instance of the class `*pandas*.**DataFrame**`
+> Notice that the object `data` returned by the method `yahoo.Get.Prices` is an instance of the class `pandas.DataFrame`
 
 Check the "examples" folder for further _examples_!
