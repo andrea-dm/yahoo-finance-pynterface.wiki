@@ -6,23 +6,23 @@
 It is really easy to use the Yahoo Finance Python Interface!<br />
 We may use `yahoo-finance-pynterface` to retrieve the timeseries of stock prices (anything between open, high, low, and close) and volumes as well as the timeseries of dividends and stock splits.<br />
 The package provides the following three methods to interact with the Yahoo Finance API:
-- `yahoo.Get.Prices`
-- `yahoo.Get.Dividends`
-- `yahoo.Get.Splits`
+- *yahoo*.`Get.Prices`
+- *yahoo*.`Get.Dividends`
+- *yahoo*.`Get.Splits`
 
 <br />
 
-### `yahoo.Get.Prices`
+### *yahoo*.`Get.Prices`
 This method has just one mandatory argument: the ticker!
 As an example, the following three lines of code will print on screen the timeseries of `AAPL` close prices:
 
 <br />
 
 ```python
-    import yahoo_finance_pynterface as yahoo
+    In[1]: import yahoo_finance_pynterface as yahoo
     
-    data = yahoo.Get.Prices("AAPL")
-    print(data['Close'])
+    In[2]: data = yahoo.Get.Prices("AAPL")
+    In[3]: print(data['Close'])
 ```
 
 <br />
@@ -36,5 +36,34 @@ Since `data` is a `pandas.DataFrame`, we can plot the result in a line chart as 
 <br />
 
 ```python    
-    data.plot(y='Close')
+    In[4]: data.plot(y='Close')
 ```
+
+<br />
+
+Check the script [`getting_price.py`](https://github.com/andrea-dm/yahoo-finance-pynterface/blob/master/examples/getting_price.py) for a complete example!<br />
+
+<br />
+
+The first argument of *yahoo*.`Get.Prices` is not restricted to only one ticker at the time!<br />
+As the function annotations suggest, it is ready to accept a list of `str` as well:
+
+<br />
+
+```python
+    In[5]: of_these_tickers = ["AAPL", "GOOGL"]
+    In[6]: data = yahoo.Get.Prices(of_these_tickers)
+```
+
+<br />
+However, in such a case a `dict` of `str, pandas.Dataframe` pairs is returned:
+
+<br />
+
+```python
+    In[7]: type(data)
+    
+    Out: 
+```
+
+<br />
