@@ -72,7 +72,7 @@ However, in such a case a `dict` of `str, pandas.Dataframe` pairs is returned:
 
 ```python
     In[9]: type(data)
-    Out: <class 'dict'>
+    Out[9]: <class 'dict'>
 ```
 
 <br />
