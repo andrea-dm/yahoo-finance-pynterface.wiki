@@ -65,7 +65,8 @@ As the function annotations suggest, it is ready to accept a list of `str` as we
 ```
 
 <br />
-However, in such a case a `dict` of `str, pandas.Dataframe` pairs is returned:<br />
+
+However, in such a case a `dict` of `str, pandas.Dataframe` pairs is returned:
 
 <br />
 
