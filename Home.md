@@ -43,7 +43,9 @@ Since `data` is a `pandas.DataFrame`, we can plot the result in a line chart as 
 <br />
 
 ```python    
-    In[4]: data.plot(y='Close')
+    In[4]: import matplotlib.pyplot as plt
+    In[5]: data.plot(y='Close')
+    In[6]: plt.show()
 ```
 
 <br />
@@ -58,8 +60,8 @@ As the function annotations suggest, it is ready to accept a list of `str` as we
 <br />
 
 ```python
-    In[5]: of_these_tickers = ["AAPL", "GOOGL"]
-    In[6]: data = yahoo.Get.Prices(of_these_tickers)
+    In[7]: of_these_tickers = ["AAPL", "GOOGL"]
+    In[8]: data = yahoo.Get.Prices(of_these_tickers)
 ```
 
 <br />
@@ -70,7 +72,7 @@ However, in such a case a `dict` of `str, pandas.Dataframe` pairs is returned:
 ```python
     In[7]: type(data)
     
-    Out: 
+    Out: <class 'dict'>
 ```
 
 <br />
