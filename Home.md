@@ -29,7 +29,7 @@ As an example, the following three lines of code will print on screen the timese
     In[1]: import yahoo_finance_pynterface as yahoo
     
     In[2]: data = yahoo.Get.Prices("AAPL")
-    In[3]: print(data['Close'])
+    In[3]: print(data.Close])
 ```
 
 <br />
