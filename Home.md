@@ -55,7 +55,7 @@ Check the script [`getting_price.py`](https://github.com/andrea-dm/yahoo-finance
 <br />
 
 The first argument of *yahoo*.`Get.Prices` is not restricted to only one ticker at the time!<br />
-As the function annotations suggest, it is ready to accept a list of `str` as well:<br />
+As the function annotations suggest, it is ready to accept a list of `str` as well:
 
 <br />
 
@@ -65,12 +65,12 @@ As the function annotations suggest, it is ready to accept a list of `str` as we
 ```
 
 <br />
-However, in such a case a `dict` of `str, pandas.Dataframe` pairs is returned:
+However, in such a case a `dict` of `str, pandas.Dataframe` pairs is returned:<br />
 
 <br />
 
 ```python
-    In[7]: type(data)
+    In[9]: type(data)
     Out: <class 'dict'>
 ```
 
